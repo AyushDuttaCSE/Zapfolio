@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Megatronix | MSIT Official Tech Club</title>
+    <title>Zapfolio | AI Portfolio Builder</title>
     <link rel="stylesheet" href="styles.css">
 
     <style>
-        /* Iframe Preview Border */
+        /* 1. PREVIEW BORDER (The Attractive White Device) */
         .iframe-wrapper {
             display: flex;
             justify-content: center;
@@ -27,10 +27,13 @@
             background-color: white;
             border: none;
             border-radius: 12px;
+            
+            /* The Layered Shadow Effect */
             box-shadow: 
                 0 0 0 10px rgba(255, 255, 255, 0.85),
                 0 0 0 20px rgba(255, 255, 255, 0.15),
                 0 30px 60px rgba(0, 0, 0, 0.6);
+            
             transition: all 0.3s ease;
         }
 
@@ -42,24 +45,25 @@
                 0 40px 70px rgba(0, 0, 0, 0.7);
         }
 
-        /* Instagram Button Style */
-        .insta-link {
-            display: inline-flex;
-            align-items: center;
-            margin-top: 15px;
-            color: #fff;
-            text-decoration: none;
-            font-family: monospace;
-            border: 1px solid rgba(255,255,255,0.2);
-            padding: 8px 16px;
-            border-radius: 4px;
-            background: rgba(255,255,255,0.05);
-            transition: 0.3s;
+        /* 2. CENTERING THE UPLOAD BUTTON */
+        /* Overriding specific styles to ensure center alignment */
+        .hero .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Centers text and elements horizontally */
+            text-align: center;
         }
-        .insta-link:hover {
-            border-color: #d62976; /* Instagram Pink/Purple */
-            background: rgba(214, 41, 118, 0.1);
-            text-shadow: 0 0 8px rgba(214, 41, 118, 0.5);
+
+        /* Ensure the upload zone doesn't stretch too wide */
+        #uploadZone {
+            margin: 40px auto 0 auto; /* Top spacing + Auto Left/Right */
+            max-width: 500px;
+            width: 100%;
+        }
+
+        .process-pipeline {
+            /* Ensuring the vertical line stays behind */
+            position: relative;
         }
     </style>
 </head>
@@ -75,15 +79,15 @@
                     </svg>
                 </div>
                 <div class="brand-text-col">
-                    <span class="brand-main">Zapfolio</span>
-                    <span class="brand-sub">Megatronix</span>
+                    <span class="brand-main">ZAPFOLIO</span>
+                    <span class="brand-sub">AI_ARCHITECT</span>
                 </div>
             </div>
 
             <div class="nav-links">
-                <a href="#tech-stack" class="nav-link">Domains</a>
-                <a href="#about" class="nav-link">About Club</a>
-                <a href="#contact" class="nav-link btn-contact">Join Us</a>
+                <a href="#tech-stack" class="nav-link">Process</a>
+                <a href="#about" class="nav-link">About AI</a>
+                <a href="#contact" class="nav-link btn-contact">Contact</a>
             </div>
         </div>
     </nav>
@@ -95,24 +99,24 @@
             <div class="bg-orb orb-2"></div>
             
             <div class="container relative-z">
-                <div class="hero-badge fade-in-up"> v2.O online</div>
+                <div class="hero-badge fade-in-up">v2.0 ONLINE</div>
                 
                 <h1 class="hero-title fade-in-up delay-1">
-                     INITIATE  <span class="text-gradient">SEQUENCE</span>
+                    INITIATE <span class="text-gradient">SEQUENCE</span>
                 </h1>
                 
                 <p class="hero-desc fade-in-up delay-2">
-                    Welcome to the nexus of innovation at MSIT.
-                    <br>Submit project abstracts or browse the repository.
+                    Upload raw resume data. The neural engine constructs your portfolio.
+                    <br>No coding required. Anonymous session active.
                 </p>
 
                 <div id="uploadZone" class="upload-zone fade-in-up delay-3">
                     <div class="zone-content">
                         <div class="icon-upload">📂</div>
-                        <h3 class="zone-title">Project Submission</h3>
-                        <p class="zone-subtitle">Drop Abstract (PDF) or Diagram (JPG)</p>
+                        <h3 class="zone-title">Drop Source File</h3>
+                        <p class="zone-subtitle">Supported: PDF, JPG, JPEG</p>
                         <div class="zone-trigger">
-                            <span>BROWSE FILES</span>
+                            <span>BROWSE SYSTEM</span>
                         </div>
                     </div>
                     <input type="file" id="fileInput" hidden accept=".pdf, image/jpeg, image/png, image/jpg" />
@@ -120,7 +124,7 @@
             </div>
             
             <div class="scroll-indicator">
-                <span>EXPLORE MEGATRONIX</span>
+                <span>HOW IT WORKS</span>
                 <div class="scroll-line"></div>
             </div>
         </section>
@@ -128,8 +132,8 @@
         <section id="tech-stack" class="section-dark">
             <div class="container">
                 <div class="section-header">
-                    <h2 class="section-title">CORE <span class="highlight">DOMAINS</span></h2>
-                    <p class="section-sub">The pillars of technical excellence at Megatronix.</p>
+                    <h2 class="section-title">SYSTEM <span class="highlight">ARCHITECTURE</span></h2>
+                    <p class="section-sub">Visualization of the autonomous generation pipeline.</p>
                 </div>
 
                 <div class="process-pipeline">
@@ -138,40 +142,40 @@
                     </div>
 
                     <div id="tech-step-0" class="tech-card">
-                        <div class="tech-icon">🤖</div>
-                        <h3>Robotics</h3>
-                        <p>Designing autonomous bots and competing in national arenas.</p>
-                        <div class="tech-tag">HARDWARE</div>
+                        <div class="tech-icon">👁️</div>
+                        <h3>1. Data Ingestion (OCR)</h3>
+                        <p>
+                            The system accepts raw PDF or Image files. <strong>Tesseract.js</strong> scans the document, identifying text layers and structural hierarchy to convert unstructured pixels into machine-readable JSON data.
+                        </p>
+                        <div class="tech-tag">INPUT_LAYER</div>
                     </div>
 
                     <div id="tech-step-1" class="tech-card">
-                        <div class="tech-icon">💻</div>
-                        <h3>Coding</h3>
-                        <p>Competitive programming, hackathons, and software development.</p>
-                        <div class="tech-tag">SOFTWARE</div>
+                        <div class="tech-icon">🧠</div>
+                        <h3>2. Neural Processing</h3>
+                        <p>
+                            <strong>Gemini 1.5 Pro</strong> analyzes the JSON. It doesn't just read; it understands career context, projects, and skills to write compelling copy and decide the best design layout for your specific profile.
+                        </p>
+                        <div class="tech-tag">LLM_LOGIC</div>
                     </div>
 
                     <div id="tech-step-2" class="tech-card">
-                        <div class="tech-icon">🎮</div>
-                        <h3>Gaming</h3>
-                        <p>Game development logic and e-sports organization.</p>
-                        <div class="tech-tag">LOGIC</div>
+                        <div class="tech-icon">⚛️</div>
+                        <h3>3. Component Synthesis</h3>
+                        <p>
+                            Based on the AI's decision, the <strong>React Engine</strong> dynamically assembles UI components. It builds the Hero, Projects, and Experience sections in real-time, hydrating the DOM within a sandboxed environment.
+                        </p>
+                        <div class="tech-tag">RENDERING</div>
                     </div>
 
                     <div id="tech-step-3" class="tech-card">
-                        <div class="tech-icon">⚡</div>
-                        <h3>Electronics</h3>
-                        <p>Circuit design, IoT implementation, and embedded systems.</p>
-                        <div class="tech-tag">CIRCUITS</div>
+                        <div class="tech-icon">▲</div>
+                        <h3>4. Edge Deployment</h3>
+                        <p>
+                            Once approved, the <strong>Vercel SDK</strong> bundles the code. It pushes the static assets to a global edge network, generating a live, shareable URL in milliseconds without server configuration.
+                        </p>
+                        <div class="tech-tag">LIVE_URL</div>
                     </div>
-
-                    <div id="tech-step-4" class="tech-card">
-                        <div class="tech-icon">🌐</div>
-                        <h3>General</h3>
-                        <p>Public relations, content creation, design, and event management.</p>
-                        <div class="tech-tag">OPERATIONS</div>
-                    </div>
-
                 </div>
             </div>
         </section>
@@ -180,25 +184,25 @@
             <div class="container">
                 <div class="about-grid">
                     <div class="about-content">
-                        <h2 class="section-title">ABOUT <span class="highlight">US</span></h2>
+                        <h2 class="section-title">ABOUT <span class="highlight">ZAPFOLIO</span></h2>
                         <p class="about-text">
-                            <strong>Megatronix</strong> is the official technical club of <strong>Meghanad Saha Institute of Technology</strong>. We are a community of innovators, builders, and dreamers dedicated to bridging the gap between theoretical knowledge and practical application.
+                            <strong>Zapfolio</strong> is an autonomous portfolio generator designed to bridge the gap between static resumes and dynamic web identities.
                         </p>
                         <p class="about-text">
-                            From organizing the annual tech fest "Paridhi" to conducting workshops on cutting-edge technologies, we strive to empower the students of MSIT to lead the future of engineering.
+                            We utilize Large Language Models (LLMs) to interpret professional history, ensuring that no manual coding is required by the end user. Just drop your file, and watch the code write itself.
                         </p>
                         <div class="stats-row">
                             <div class="stat-item">
-                                <span class="stat-num">MSIT</span>
-                                <span class="stat-label">Campus</span>
+                                <span class="stat-num">0s</span>
+                                <span class="stat-label">Latency</span>
                             </div>
                             <div class="stat-item">
-                                <span class="stat-num">24/7</span>
-                                <span class="stat-label">Active</span>
+                                <span class="stat-num">No</span>
+                                <span class="stat-label">Auth</span>
                             </div>
                             <div class="stat-item">
-                                <span class="stat-num">Tech</span>
-                                <span class="stat-label">Fest</span>
+                                <span class="stat-num">AI</span>
+                                <span class="stat-label">Native</span>
                             </div>
                         </div>
                     </div>
@@ -208,11 +212,10 @@
                                 <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
                             </div>
                             <code>
-                                <span class="c-purple">class</span> <span class="c-yellow">Megatronix</span> {<br>
+                                <span class="c-purple">class</span> <span class="c-yellow">Zapfolio</span> {<br>
                                 &nbsp;&nbsp;<span class="c-purple">constructor</span>() {<br>
-                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="c-blue">this</span>.institute = <span class="c-green">'MSIT'</span>;<br>
-                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="c-blue">this</span>.mission = <span class="c-green">'Innovate'</span>;<br>
-                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="c-blue">this</span>.legacy = <span class="c-orange">Infinity</span>;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="c-blue">this</span>.mode = <span class="c-green">'autonomous'</span>;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="c-blue">this</span>.speed = <span class="c-orange">Infinity</span>;<br>
                                 &nbsp;&nbsp;}<br>
                                 }
                             </code>
@@ -225,38 +228,29 @@
         <section id="contact" class="section-dark">
             <div class="container">
                 <div class="contact-wrapper">
-                    <h2 class="section-title">JOIN THE <span class="highlight">NEXUS</span></h2>
-                    <p style="color: #888; margin-bottom: 20px;">Reach out for collaborations, membership, or event queries.</p>
+                    <h2 class="section-title">ESTABLISH <span class="highlight">CONNECTION</span></h2>
                     
-                    <form class="cyber-form" onsubmit="event.preventDefault(); alert('MESSAGE SENT TO MEGATRONIX TEAM.');">
+                    <form class="cyber-form" onsubmit="event.preventDefault(); alert('TRANSMISSION SENT.');">
                         <div class="form-group">
-                            <label>NAME / ORGANISATION</label>
-                            <input type="text" placeholder="Enter Name">
+                            <label>IDENTIFIER_NAME</label>
+                            <input type="text" placeholder="John Doe">
                         </div>
                         <div class="form-group">
-                            <label>CONTACT EMAIL</label>
-                            <input type="email" placeholder="email@example.com">
+                            <label>COMM_CHANNEL (EMAIL)</label>
+                            <input type="email" placeholder="user@net.com">
                         </div>
                         <div class="form-group">
-                            <label>QUERY / MESSAGE</label>
-                            <textarea rows="4" placeholder="How can we help?"></textarea>
+                            <label>DATA_PACKET (MESSAGE)</label>
+                            <textarea rows="4" placeholder="Enter query..."></textarea>
                         </div>
                         <button class="btn btn-neon full-width">TRANSMIT DATA</button>
                     </form>
-
-                    <div style="text-align: center; margin-top: 30px;">
-                        <p style="color: #666; font-size: 0.9em; margin-bottom: 10px;">CONNECT ON SOCIALS</p>
-                        <a href="https://instagram.com/megatronix_msit" target="_blank" class="insta-link">
-                            📸 @megatronix_msit
-                        </a>
-                    </div>
-
                 </div>
             </div>
         </section>
 
         <footer class="footer">
-            <p>MEGATRONIX © 2024 // MEGHANAD SAHA INSTITUTE OF TECHNOLOGY</p>
+            <p>ZAPFOLIO_CORE © 2024 // ALL RIGHTS RESERVED</p>
         </footer>
 
     </main>
@@ -267,13 +261,13 @@
                 <span class="dot red"></span>
                 <span class="dot yellow"></span>
                 <span class="dot green"></span>
-                <span class="term-title">SYSTEM_BOOT</span>
+                <span class="term-title">PROCESS_DAEMON</span>
             </div>
             <div id="terminalLogs" class="terminal-body"></div>
             <div class="progress-wrapper">
                 <div id="progressFill" class="progress-fill"></div>
             </div>
-            <div class="cyber-glitch" data-text="INITIALIZING...">INITIALIZING...</div>
+            <div class="cyber-glitch" data-text="PROCESSING...">PROCESSING...</div>
         </div>
     </div>
 
@@ -284,17 +278,17 @@
                     <span class="status-dot"></span>
                     LIVE
                 </div>
-                <span id="fileNameDisplay" class="file-tag">project_abstract.pdf</span>
+                <span id="fileNameDisplay" class="file-tag">file.pdf</span>
             </div>
             
             <div class="editor-center">
                 <button id="btnDeploy" class="btn btn-neon btn-large">
-                    <span class="btn-text">🚀 SUBMIT PROJECT</span>
+                    <span class="btn-text">🚀 INITIATE VERCEL DEPLOY</span>
                 </button>
             </div>
 
             <div class="editor-right">
-                <button id="btnClose" class="btn btn-ghost">EXIT</button>
+                <button id="btnClose" class="btn btn-ghost">ABORT</button>
             </div>
         </div>
         
