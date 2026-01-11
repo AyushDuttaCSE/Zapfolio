@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Megatronix | MSIT Official Tech Club</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Iframe Preview Border */
+        .iframe-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: calc(100vh - 80px);
+            width: 100%;
+            background-color: transparent; 
+            padding: 40px;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+
+        #previewFrame {
+            width: 100%;
+            max-width: 1100px;
+            height: 90%;
+            background-color: white;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 
+                0 0 0 10px rgba(255, 255, 255, 0.85),
+                0 0 0 20px rgba(255, 255, 255, 0.15),
+                0 30px 60px rgba(0, 0, 0, 0.6);
+            transition: all 0.3s ease;
+        }
+
+        #previewFrame:hover {
+            transform: translateY(-2px);
+            box-shadow: 
+                0 0 0 10px rgba(255, 255, 255, 1), 
+                0 0 0 22px rgba(255, 255, 255, 0.25), 
+                0 40px 70px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Instagram Button Style */
+        .insta-link {
+            display: inline-flex;
+            align-items: center;
+            margin-top: 15px;
+            color: #fff;
+            text-decoration: none;
+            font-family: monospace;
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 8px 16px;
+            border-radius: 4px;
+            background: rgba(255,255,255,0.05);
+            transition: 0.3s;
+        }
+        .insta-link:hover {
+            border-color: #d62976; /* Instagram Pink/Purple */
+            background: rgba(214, 41, 118, 0.1);
+            text-shadow: 0 0 8px rgba(214, 41, 118, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <div class="brand" onclick="location.reload()">
+                <div class="logo-wrapper">
+                    <svg class="logo-svg" viewBox="0 0 40 40">
+                        <path class="logo-bg" d="M5 20 L15 5 L15 15 L35 15 L25 35 L25 25 L5 25 Z" />
+                        <path class="logo-stroke" d="M5 20 L15 5 L15 15 L35 15 L25 35 L25 25 L5 25 Z" />
+                    </svg>
+                </div>
+                <div class="brand-text-col">
+                    <span class="brand-main">Zapfolio</span>
+                    <span class="brand-sub">Megatronix</span>
+                </div>
+            </div>
+
+            <div class="nav-links">
+                <a href="#tech-stack" class="nav-link">Domains</a>
+                <a href="#about" class="nav-link">About Club</a>
+                <a href="#contact" class="nav-link btn-contact">Join Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="view-landing">
+        
+        <section class="hero">
+            <div class="bg-orb orb-1"></div>
+            <div class="bg-orb orb-2"></div>
+            
+            <div class="container relative-z">
+                <div class="hero-badge fade-in-up"> v2.O online</div>
+                
+                <h1 class="hero-title fade-in-up delay-1">
+                     INITIATE  <span class="text-gradient">SEQUENCE</span>
+                </h1>
+                
+                <p class="hero-desc fade-in-up delay-2">
+                    Welcome to the nexus of innovation at MSIT.
+                    <br>Submit project abstracts or browse the repository.
+                </p>
+
+                <div id="uploadZone" class="upload-zone fade-in-up delay-3">
+                    <div class="zone-content">
+                        <div class="icon-upload">📂</div>
+                        <h3 class="zone-title">Project Submission</h3>
+                        <p class="zone-subtitle">Drop Abstract (PDF) or Diagram (JPG)</p>
+                        <div class="zone-trigger">
+                            <span>BROWSE FILES</span>
+                        </div>
+                    </div>
+                    <input type="file" id="fileInput" hidden accept=".pdf, image/jpeg, image/png, image/jpg" />
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <span>EXPLORE MEGATRONIX</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <section id="tech-stack" class="section-dark">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">CORE <span class="highlight">DOMAINS</span></h2>
+                    <p class="section-sub">The pillars of technical excellence at Megatronix.</p>
+                </div>
+
+                <div class="process-pipeline">
+                    <div class="pipeline-track">
+                        <div class="data-packet"></div>
+                    </div>
+
+                    <div id="tech-step-0" class="tech-card">
+                        <div class="tech-icon">🤖</div>
+                        <h3>Robotics</h3>
+                        <p>Designing autonomous bots and competing in national arenas.</p>
+                        <div class="tech-tag">HARDWARE</div>
+                    </div>
+
+                    <div id="tech-step-1" class="tech-card">
+                        <div class="tech-icon">💻</div>
+                        <h3>Coding</h3>
+                        <p>Competitive programming, hackathons, and software development.</p>
+                        <div class="tech-tag">SOFTWARE</div>
+                    </div>
+
+                    <div id="tech-step-2" class="tech-card">
+                        <div class="tech-icon">🎮</div>
+                        <h3>Gaming</h3>
+                        <p>Game development logic and e-sports organization.</p>
+                        <div class="tech-tag">LOGIC</div>
+                    </div>
+
+                    <div id="tech-step-3" class="tech-card">
+                        <div class="tech-icon">⚡</div>
+                        <h3>Electronics</h3>
+                        <p>Circuit design, IoT implementation, and embedded systems.</p>
+                        <div class="tech-tag">CIRCUITS</div>
+                    </div>
+
+                    <div id="tech-step-4" class="tech-card">
+                        <div class="tech-icon">🌐</div>
+                        <h3>General</h3>
+                        <p>Public relations, content creation, design, and event management.</p>
+                        <div class="tech-tag">OPERATIONS</div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section-black">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <h2 class="section-title">ABOUT <span class="highlight">US</span></h2>
+                        <p class="about-text">
+                            <strong>Megatronix</strong> is the official technical club of <strong>Meghanad Saha Institute of Technology</strong>. We are a community of innovators, builders, and dreamers dedicated to bridging the gap between theoretical knowledge and practical application.
+                        </p>
+                        <p class="about-text">
+                            From organizing the annual tech fest "Paridhi" to conducting workshops on cutting-edge technologies, we strive to empower the students of MSIT to lead the future of engineering.
+                        </p>
+                        <div class="stats-row">
+                            <div class="stat-item">
+                                <span class="stat-num">MSIT</span>
+                                <span class="stat-label">Campus</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">24/7</span>
+                                <span class="stat-label">Active</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-num">Tech</span>
+                                <span class="stat-label">Fest</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="code-block">
+                            <div class="code-header">
+                                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                            </div>
+                            <code>
+                                <span class="c-purple">class</span> <span class="c-yellow">Megatronix</span> {<br>
+                                &nbsp;&nbsp;<span class="c-purple">constructor</span>() {<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="c-blue">this</span>.institute = <span class="c-green">'MSIT'</span>;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="c-blue">this</span>.mission = <span class="c-green">'Innovate'</span>;<br>
+                                &nbsp;&nbsp;&nbsp;&nbsp;<span class="c-blue">this</span>.legacy = <span class="c-orange">Infinity</span>;<br>
+                                &nbsp;&nbsp;}<br>
+                                }
+                            </code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-dark">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <h2 class="section-title">JOIN THE <span class="highlight">NEXUS</span></h2>
+                    <p style="color: #888; margin-bottom: 20px;">Reach out for collaborations, membership, or event queries.</p>
+                    
+                    <form class="cyber-form" onsubmit="event.preventDefault(); alert('MESSAGE SENT TO MEGATRONIX TEAM.');">
+                        <div class="form-group">
+                            <label>NAME / ORGANISATION</label>
+                            <input type="text" placeholder="Enter Name">
+                        </div>
+                        <div class="form-group">
+                            <label>CONTACT EMAIL</label>
+                            <input type="email" placeholder="email@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label>QUERY / MESSAGE</label>
+                            <textarea rows="4" placeholder="How can we help?"></textarea>
+                        </div>
+                        <button class="btn btn-neon full-width">TRANSMIT DATA</button>
+                    </form>
+
+                    <div style="text-align: center; margin-top: 30px;">
+                        <p style="color: #666; font-size: 0.9em; margin-bottom: 10px;">CONNECT ON SOCIALS</p>
+                        <a href="https://instagram.com/megatronix_msit" target="_blank" class="insta-link">
+                            📸 @megatronix_msit
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>MEGATRONIX © 2024 // MEGHANAD SAHA INSTITUTE OF TECHNOLOGY</p>
+        </footer>
+
+    </main>
+
+    <div id="view-loading" class="loading-overlay hidden">
+        <div class="loader-terminal">
+            <div class="terminal-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="term-title">SYSTEM_BOOT</span>
+            </div>
+            <div id="terminalLogs" class="terminal-body"></div>
+            <div class="progress-wrapper">
+                <div id="progressFill" class="progress-fill"></div>
+            </div>
+            <div class="cyber-glitch" data-text="INITIALIZING...">INITIALIZING...</div>
+        </div>
+    </div>
+
+    <div id="view-editor" class="editor-container hidden">
+        <div class="editor-header">
+            <div class="editor-left">
+                <div class="status-indicator">
+                    <span class="status-dot"></span>
+                    LIVE
+                </div>
+                <span id="fileNameDisplay" class="file-tag">project_abstract.pdf</span>
+            </div>
+            
+            <div class="editor-center">
+                <button id="btnDeploy" class="btn btn-neon btn-large">
+                    <span class="btn-text">🚀 SUBMIT PROJECT</span>
+                </button>
+            </div>
+
+            <div class="editor-right">
+                <button id="btnClose" class="btn btn-ghost">EXIT</button>
+            </div>
+        </div>
+        
+        <div class="iframe-wrapper">
+            <iframe id="previewFrame" class="preview-frame"></iframe>
+            <div id="emptyState" class="empty-state">
+                <div class="blink-cursor">_</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
